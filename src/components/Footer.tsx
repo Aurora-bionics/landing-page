@@ -1,6 +1,7 @@
 import { Mail, MapPin, Phone } from "lucide-react";
 import Link from "next/link";
 import { AuroraLogoFull } from "./AuroraLogo";
+import { SocialLinks } from "./ui/SocialLinks";
 
 const columns = [
   {
@@ -70,6 +71,8 @@ export function Footer() {
               <MapPin size={15} className="text-ink-mute" /> University of Ibadan, Nigeria
             </li>
           </ul>
+          <p className="mt-6 text-sm font-semibold text-ink">Follow us</p>
+          <SocialLinks className="mt-3" />
         </div>
       </div>
 

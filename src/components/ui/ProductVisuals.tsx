@@ -108,57 +108,30 @@ export function OxygenVisual() {
   );
 }
 
-/* ---------------- Aurora Care: app with emergency routing ---------------- */
+/* ---------------- Aurora Care: the real app ---------------- */
 export function CareVisual() {
+  const screen = photos.careAppScreen;
   return (
-    <div className="relative flex h-full w-full items-center justify-center pt-6">
+    <div className="relative flex h-full w-full items-center justify-center py-6">
       <div className="aurora-blob h-56 w-56 bg-rose/35" />
-      <div className="relative w-[210px] rounded-[2.4rem] bg-ink p-2 float-shadow">
-        <div className="relative overflow-hidden rounded-[2rem] bg-[#eef1ec]">
-          <svg viewBox="0 0 200 300" className="block w-full" aria-hidden>
-            {/* Blocks */}
-            <rect width="200" height="300" fill="#eef1ec" />
-            <rect x="12" y="14" width="70" height="56" rx="6" fill="#e2e8de" />
-            <rect x="104" y="14" width="84" height="80" rx="6" fill="#e2e8de" />
-            <rect x="12" y="92" width="70" height="90" rx="6" fill="#dcefe6" />
-            <rect x="104" y="116" width="84" height="66" rx="6" fill="#e2e8de" />
-            <rect x="12" y="204" width="176" height="80" rx="6" fill="#e2e8de" />
-            {/* Roads */}
-            <path d="M0 82 H200 M93 0 V300 M0 193 H200" stroke="#ffffff" strokeWidth="10" />
-            {/* Route */}
-            <path
-              d="M40 250 V193 H93 V82 H160 V40"
-              fill="none"
-              stroke="#0d8f80"
-              strokeWidth="5"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-            />
-            <path
-              d="M40 250 V193 H93 V82 H160 V40"
-              fill="none"
-              stroke="#ffffff"
-              strokeWidth="1.5"
-              strokeDasharray="4 8"
-              className="animate-dash"
-            />
-            <circle cx="40" cy="250" r="8" fill="#ffffff" stroke="#3d1683" strokeWidth="4" />
-            <circle cx="160" cy="40" r="14" fill="#3d1683" fillOpacity="0.15" />
-            <circle cx="160" cy="40" r="7" fill="#3d1683" />
-          </svg>
-          <div className="absolute inset-x-2.5 bottom-2.5 rounded-2xl bg-white p-3 card-shadow">
-            <p className="text-[10px] text-ink-mute">Nearest facility</p>
-            <p className="text-[12px] font-bold text-ink">University College Hospital</p>
-            <div className="mt-2 flex items-center justify-between">
-              <span className="text-[11px] font-semibold text-teal">4 min · 1.8 km</span>
-              <span className="flex items-center gap-1 rounded-full bg-plum px-2.5 py-1 text-[10px] font-semibold text-white">
-                <Navigation size={10} /> Go
-              </span>
-            </div>
+      <div className="relative w-[190px] rounded-[2.2rem] bg-ink p-[7px] float-shadow sm:w-[210px]">
+        <div className="relative overflow-hidden rounded-[1.85rem] bg-white">
+          <div className="relative flex h-7 items-center justify-between px-5 text-[9px] font-semibold text-ink">
+            <span>9:41</span>
+            <span className="absolute left-1/2 top-1.5 h-[18px] w-[68px] -translate-x-1/2 rounded-full bg-ink" />
+            <span className="h-1.5 w-3 rounded-[2px] border border-ink/70" />
           </div>
+          <Image
+            src={screen.src}
+            alt={screen.alt}
+            placeholder="blur"
+            sizes="210px"
+            className="block h-auto w-full"
+          />
         </div>
       </div>
-      <Chip icon={<Heart size={15} />} label="Alert sent to" value="Midwife Ade" className="right-[5%] top-[14%]" />
+      <Chip icon={<Heart size={15} />} label="Live monitor" value="Belt connected" className="left-[5%] top-[16%]" />
+      <Chip icon={<Navigation size={15} />} label="Emergency" value="Nearest hospital" className="bottom-[12%] right-[5%]" />
     </div>
   );
 }

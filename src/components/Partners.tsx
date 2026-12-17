@@ -43,6 +43,7 @@ function LogoTile({ logo, hidden }: { logo: Logo; hidden?: boolean }) {
         src={logo.src}
         alt={hidden ? "" : `${logo.name} logo`}
         unoptimized={logo.svg}
+        loading="eager"
         sizes="224px"
         className={logo.bleed ? "h-full w-full object-contain" : "max-h-12 w-auto max-w-full object-contain sm:max-h-14"}
       />
