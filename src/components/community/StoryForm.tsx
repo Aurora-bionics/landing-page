@@ -147,7 +147,7 @@ export function StoryForm({ topics }: { topics: readonly string[] }) {
         <button
           type="submit"
           disabled={pending}
-          className="inline-flex items-center justify-center gap-2 rounded-full bg-plum px-7 py-3.5 text-sm font-semibold text-white shadow-[0_10px_30px_-10px_rgba(61,22,131,0.6)] transition-colors hover:bg-plum-mid disabled:opacity-60"
+          className="inline-flex items-center justify-center gap-2 rounded-full bg-plum px-7 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-plum-mid disabled:opacity-60"
         >
           {pending ? "Sharing…" : "Share my story"}
           <Heart size={15} />
