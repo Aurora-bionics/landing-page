@@ -24,7 +24,7 @@ const team: Person[] = [
 const advisors: Person[] = [
   { name: "Prof. Oluwakemi Tongo", role: "Pediatrician, UCH", photo: oluwakemiTongo },
   { name: "Engr. Gbolahan Bankole", role: "Biomedical Engineer, UCH", photo: gbolahanBankole },
-  { name: "Dr. Labiran", role: "Advisor", photo: drLabiran },
+  { name: "Dr. Wole Labiran", role: "Advisor", photo: drLabiran },
   { name: "Dr. Emmanuel Eyigbe", role: "General Practitioner", photo: emmanuelEyigbe },
 ];
 

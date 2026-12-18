@@ -1,4 +1,4 @@
-import { Mail, MapPin, Phone } from "lucide-react";
+import { Mail, Phone } from "lucide-react";
 import Link from "next/link";
 import { AuroraLogoFull } from "./AuroraLogo";
 import { SocialLinks } from "./ui/SocialLinks";
@@ -66,9 +66,6 @@ export function Footer() {
               <a href="tel:+2347037403815" className="flex items-center gap-2.5 hover:text-plum">
                 <Phone size={15} className="text-ink-mute" /> 0703 740 3815
               </a>
-            </li>
-            <li className="flex items-center gap-2.5">
-              <MapPin size={15} className="text-ink-mute" /> University of Ibadan, Nigeria
             </li>
           </ul>
           <p className="mt-6 text-sm font-semibold text-ink">Follow us</p>
